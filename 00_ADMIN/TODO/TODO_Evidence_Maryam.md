@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: T-05 run in V2.1: MATCH. Two new screenshots (`05_EVIDENCE/T-05_part_families_seals_...png`, `T-05_scorecard_Moon_Co_...png`), lines added to EVIDENCE_LIST.md. Please log them. T-03 to T-07 are now all run: MATCH on all five.
 - 2026-11-29, from Fatema: T-03 and T-04 run in V2.1: MATCH. Two new screenshots (`05_EVIDENCE/T-03_part_families_pumps_...png`, `T-04_part_families_valves_...png`), lines added to EVIDENCE_LIST.md. Please log them. T-05 follows.
 - 2026-11-29, from Fatema: T-07 (Ammar's case) run in V2.1: MATCH. New screenshot `05_EVIDENCE/T-07_scorecard_SUP-26_V2.1_2026-11-29_Fatema.png`, line added to EVIDENCE_LIST.md. Please log it.
 - 2026-11-29, from Fatema: your T-06 is run in V2.1: MATCH (MEMO-90 "Talbek-Castings" is CANNOT DETERMINE (match); SUP-02 stays NO GAP, GREEN). Two screenshots `05_EVIDENCE/T-06_memo_matching_MEMO-90_V2.1_2026-11-29_Fatema.png` and `05_EVIDENCE/T-06_scorecard_SUP-02_V2.1_2026-11-29_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them.
