@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: AQ-1 to AQ-5 all run in V2.1: MATCH on all five, screenshots in 05_EVIDENCE. Next: tell Maryam before starting the memo re-read.
 - 2026-11-29, from Fatema: AQ-4 run in V2.1: MATCH, four screenshots in 05_EVIDENCE. Still to run: AQ-5.
 - 2026-11-29, from Fatema: AQ-1 run in V2.1: MATCH (26 of 26), screenshot in 05_EVIDENCE. Still to run: AQ-4 (Contradictions box screenshot) and AQ-5.
 - 2026-11-29, from Fatema: AQ-3 run in V2.1: MATCH, two screenshots in 05_EVIDENCE. Next: AQ-4 in V2.1.
