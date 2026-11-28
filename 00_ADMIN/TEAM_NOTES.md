@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-29, for Ammar and Maryam, from Fatema: AQ-3 run in V2.1: MATCH (single source SUP-05 PCB assemblies and SUP-09 mechanical seals, Amberlode lost in MEMO-17). Two screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request #45 ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: AQ-2 run in V2.1: MATCH (never assessed SUP-19, SUP-24, SUP-25). Screenshot `05_EVIDENCE/AQ-2_never_assessed_V2.1_2026-11-29_Fatema.png`, logged in EVIDENCE_LIST.md. Pull request #45 ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: AQ-1 to AQ-5 expected results written in the test record, before opening V2 (expected: RED 1, AMBER 6, CANNOT DETERMINE 4, GREEN 15). NOT RUN yet; Fatema runs them in V2 next. Pull request ready to merge.
 - 2026-11-28, for Fatema and Maryam, from Ammar: test record: T-01 and T-02 now say "V1 (v01_2026-11-25)" in Version tested (no results changed), and the Excel copy has the same version-label note as the .md.

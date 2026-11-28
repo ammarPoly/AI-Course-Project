@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: AQ-3 run in V2.1: MATCH. Two new screenshots `05_EVIDENCE/AQ-3_single_source_V2.1_2026-11-29_Fatema.png` and `05_EVIDENCE/AQ-3_part_families_V2.1_2026-11-29_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them.
 - 2026-11-29, from Fatema: AQ-2 run in V2.1: MATCH. New screenshot `05_EVIDENCE/AQ-2_never_assessed_V2.1_2026-11-29_Fatema.png`, line added to EVIDENCE_LIST.md. Please log it.
 - 2026-11-29, from Fatema: AQ-1 to AQ-5 expected results written (NOT RUN yet). Next: Fatema runs them in V2 and sends you the screenshots.
 - 2026-11-28, from Ammar: test record: T-01 and T-02 now say "V1 (v01_2026-11-25)" in Version tested (no results changed), and the Excel copy has the same version-label note as the .md.
