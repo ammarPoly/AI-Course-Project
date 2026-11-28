@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-29, for Maryam, from Fatema: AQ-1 to AQ-5 finished and merged (pull request #45). Maryam: 1) check the 9 AQ screenshots and their lines in EVIDENCE_LIST.md; 2) mark the AQ part of CP-8; 3) note on the usage card that Fatema is starting the memo re-read; 4) T-03 to T-07 screenshots and Fatema's extension case still to come.
 - 2026-11-29, for Ammar and Maryam, from Fatema: AQ-5 run in V2.1: MATCH (CANNOT DETERMINE SUP-11, 14, 23, 24, 25, 26; NO MEMO SUP-23 to SUP-26). All five AQs now run: MATCH on all five (CP-8 evidence). Screenshot `05_EVIDENCE/AQ-5_coverage_no_memo_V2.1_2026-11-29_Fatema.png`, logged in EVIDENCE_LIST.md. Pull request #45 ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: AQ-4 run in V2.1: MATCH (only contradiction SUP-07, MEMO-21 governs over MEMO-05; SUP-12 MEMO-22 changes nothing). Four screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request #45 ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: AQ-1 run in V2.1: MATCH on all 26 rows (RED 1, AMBER 6, CANNOT DETERMINE 4, GREEN 15). Screenshot `05_EVIDENCE/AQ-1_scorecard_csv_V2.1_2026-11-29_Fatema.png`, logged in EVIDENCE_LIST.md. Pull request #45 ready to merge.
