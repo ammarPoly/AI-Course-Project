@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: your T-07 is run in V2.1: MATCH (SUP-26 Mallowmere INDEMNITY GAP, AMBER). Pull request ready to merge.
 - 2026-11-29, from Fatema: T-06 (Maryam's REFUSAL case) run in V2.1: MATCH. Pull request ready to merge.
 - 2026-11-29, from Fatema: memo re-read finished: 6 INDEPENDENT CHECK lines (T-08 to T-13), MATCH on all 6, no missed sentence in the batch CSVs. Pull request ready to merge.
 - 2026-11-29, from Fatema: AQ-5 run in V2.1: MATCH. All five AQs run on V2.1: MATCH on all five. Pull request #45 ready to merge.

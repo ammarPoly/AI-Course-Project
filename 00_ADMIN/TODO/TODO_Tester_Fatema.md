@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: T-07 run in V2.1: MATCH, screenshot in 05_EVIDENCE. Next: T-03 to T-05 (input files to be made).
 - 2026-11-29, from Fatema: T-06 run in V2.1: MATCH, two screenshots in 05_EVIDENCE. Next: T-07, then T-03 to T-05.
 - 2026-11-29, from Fatema: memo re-read finished: T-08 to T-13, MATCH on all 6. Next: run T-03 to T-07, then write my own extension case.
 - 2026-11-29, from Fatema: AQ-1 to AQ-5 all run in V2.1: MATCH on all five, screenshots in 05_EVIDENCE. Next: tell Maryam before starting the memo re-read.
