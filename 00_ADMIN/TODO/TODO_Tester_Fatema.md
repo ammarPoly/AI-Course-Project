@@ -9,6 +9,12 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: AQ-1 to AQ-5 all run in V2.1: MATCH on all five, screenshots in 05_EVIDENCE. Next: tell Maryam before starting the memo re-read.
+- 2026-11-29, from Fatema: AQ-4 run in V2.1: MATCH, four screenshots in 05_EVIDENCE. Still to run: AQ-5.
+- 2026-11-29, from Fatema: AQ-1 run in V2.1: MATCH (26 of 26), screenshot in 05_EVIDENCE. Still to run: AQ-4 (Contradictions box screenshot) and AQ-5.
+- 2026-11-29, from Fatema: AQ-3 run in V2.1: MATCH, two screenshots in 05_EVIDENCE. Next: AQ-4 in V2.1.
+- 2026-11-29, from Fatema: AQ-2 run in V2.1: MATCH, screenshot in 05_EVIDENCE. Next: AQ-3 in V2.1.
+- 2026-11-29, from Fatema: AQ-1 to AQ-5 expected results written. Next: open V2, check each AQ on all 26 suppliers, record MATCH or MISMATCH with the version label, and send the screenshots to Maryam.
 - 2026-11-28, from Ammar: test record: T-01 and T-02 now say "V1 (v01_2026-11-25)" in Version tested (no results changed), and the Excel copy has the same version-label note as the .md.
 - 2026-11-28, from Ammar: T-07 added (Ammar's extension case, expected result written by Ammar before any run): invented MEMO-99 for SUP-26 Mallowmere with an indemnity cap of BHD 39,000. Inputs in `04_TESTS/T-07_inputs/`. Fatema: please run it with the other tests (Use my own files, Add memo and Add extraction), record the verdict and the version label, and send the screenshot to Maryam.
 - 2026-11-28, from Ammar: the tutor replied on V1 (saved in `05_EVIDENCE/G05_tutor_reply_2026-11-28_v1_review.md`). Order now: 1) AQ-1 to AQ-5 expected results with the RR-C5 clause, then run them on all 26 suppliers (this is CP-8 evidence); 2) re-read 2 memos per batch BEFORE opening the AI cross-check; 3) T-03 to T-06. Hussain now traces the five flags instead of you. Write the version label shown on the page (V1 or V2) in "Version tested" for every run. Still one extension case from you, any kind.
