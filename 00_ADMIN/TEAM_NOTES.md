@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-28, for Ammar and Maryam, from Fatema: AQ-2 run in V2.1: MATCH (never assessed SUP-19, SUP-24, SUP-25). Screenshot `05_EVIDENCE/AQ-2_never_assessed_V2.1_2026-11-28_Fatema.png`, logged in EVIDENCE_LIST.md. Pull request #45 ready to merge.
 - 2026-11-28, for Ammar and Maryam, from Fatema: AQ-1 to AQ-5 expected results written in the test record, before opening V2 (expected: RED 1, AMBER 6, CANNOT DETERMINE 4, GREEN 15). NOT RUN yet; Fatema runs them in V2 next. Pull request ready to merge.
 - 2026-11-28, for Fatema and Maryam, from Ammar: test record: T-01 and T-02 now say "V1 (v01_2026-11-25)" in Version tested (no results changed), and the Excel copy has the same version-label note as the .md.
 - 2026-11-28, for Fatema, Maryam and Ammar, from Ammar: T-07 added (Ammar's extension case, expected result written by Ammar before any run): invented MEMO-99 for SUP-26 Mallowmere with an indemnity cap of BHD 39,000. Inputs in `04_TESTS/T-07_inputs/`. Fatema: please run it with the other tests (Use my own files, Add memo and Add extraction), record the verdict and the version label, and send the screenshot to Maryam.
