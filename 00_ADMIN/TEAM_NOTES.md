@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-29, for Ammar, from Fatema: input files for T-03 to T-05 made in 04_TESTS/T-03_inputs/ to T-05_inputs/ (invented master, log, memos, extraction CSV; checked that they load in V2.1). Fatema runs them next. Pull request ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: T-07 (Ammar's case) run in V2.1: MATCH (SUP-26 Mallowmere INDEMNITY GAP, AMBER). Screenshot `05_EVIDENCE/T-07_scorecard_SUP-26_V2.1_2026-11-29_Fatema.png`, logged in EVIDENCE_LIST.md. Pull request ready to merge.
 - 2026-11-29, for Maryam and Ammar, from Fatema: T-06 (Maryam's REFUSAL case) run in V2.1: MATCH. MEMO-90 "Talbek-Castings" is CANNOT DETERMINE (match); SUP-02 unchanged (NO GAP, GREEN). Two screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: memo re-read (independent check) finished: MEMO-03, 06 (batch 1), 11, 13 (batch 2), 19, 22 (batch 3), MATCH on all 6, recorded as T-08 to T-13 INDEPENDENT CHECK. No missed sentence found. Maryam: please note the end on the usage card. Pull request ready to merge.
