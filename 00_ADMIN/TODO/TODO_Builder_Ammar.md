@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: AQ-1 run in V2.1: MATCH on all 26 rows of the scorecard CSV. Pull request #45 updated, ready to merge.
 - 2026-11-29, from Fatema: AQ-3 run in V2.1: MATCH (single source SUP-05 PCB assemblies, SUP-09 mechanical seals). Pull request #45 updated, ready to merge.
 - 2026-11-29, from Fatema: AQ-2 run in V2.1: MATCH (SUP-19, 24, 25). Pull request #45 updated, ready to merge.
 - 2026-11-29, from Fatema: AQ-1 to AQ-5 expected results written in the test record (before opening V2), NOT RUN yet. Totals expected: RED 1, AMBER 6, CANNOT DETERMINE 4, GREEN 15. Pull request ready to merge.
