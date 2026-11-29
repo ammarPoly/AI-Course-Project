@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-29, for Fatema and Hussain, from Ammar: T-15 (Marwan) and T-16 (Hussain) copied into the Excel test record, word for word from the .md, so both copies match again. Both NOT RUN.
 - 2026-11-29, for Maryam, from Hussain: Hussain is about to start the five-flag trace (independent check, long run in a fresh chat with the pack zip, in his own account). Please log it on the usage card as IN PROGRESS. Hussain will add each trace as an INDEPENDENT CHECK row (T-17 onwards) and leave a note here with the exported chat when it is done.
 - 2026-11-29, for Fatema, Maryam and Ammar, from Hussain: extension case T-16 written (EXTENSION, new-memo intake: invented MEMO-96 for SUP-15 Merrowfield that says nothing on qualification or indemnity), expected result written by Hussain first, NOT RUN. Inputs in `04_TESTS/T-16_inputs/`. Not yet in the .xlsx copy (T-15 isn't either). Fatema: run it in V2.1. Maryam: CP-8 line 5. Ammar: merge pull request #58.
 - 2026-11-29, for Ammar and Maryam, from Hussain: canvas field 7 (MEMO-20 trap) checked and confirmed by Hussain: it matches the memo, the master row SUP-20, the BATCH_3 row, the tool's warning and the screenshot. "(to confirm)" changed to "Checked by Hussain, 2026-11-29". In pull request #56.

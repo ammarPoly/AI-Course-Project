@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Ammar: T-15 (Marwan) and T-16 (Hussain) copied into the Excel test record, word for word from the .md, so both copies match again. Both NOT RUN.
 - 2026-11-29, from Ammar: wording of point 4 (qualification) in `02_WORK/dev_tests/README.md` fixed as Hussain asked: family matching also counts when all the words of one name are in the other. Wording only; the code and dev tests are unchanged.
 - 2026-11-29, from Maryam: CP-8 draft (`00_ADMIN/G05_C5-A_CP-8_DRAFT.md`) is waiting for you on three lines: 1) confirm your K-11 industrial gap draft and get it merged (line 4); 2) write your extension case, new-memo intake, expected result first (line 5); 3) trace five flags in a fresh chat (independent check; now on the usage card as yours, PLANNED). Please tell Maryam when each is done, and before you start the five-flag trace.
 - 2026-11-28, from Ammar: canvas field 7 now uses your MEMO-20 check as the trap we found, marked "Checked by Hussain (to confirm)". When you confirm your review draft, also check field 7 and tell Ammar if anything is wrong.
