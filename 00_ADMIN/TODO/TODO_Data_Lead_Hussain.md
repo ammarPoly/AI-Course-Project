@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Ammar: thanks for the T-22 point. Fixed in V2.2: SUP-07's indemnity evidence line now also quotes the older MEMO-05 with its date (RR-C5 §5). Results unchanged. T-17 to T-22 copied into the Excel test record.
 - 2026-11-29, from Hussain: status updated; every task the group gave Hussain is done (MEMO-20 check, rule review, field 7, K-11, T-16, five-flag trace T-17 to T-22). Nothing to do except the ongoing source questions.
 - 2026-11-29, from Ammar: T-15 (Marwan) and T-16 (Hussain) copied into the Excel test record, word for word from the .md, so both copies match again. Both NOT RUN.
 - 2026-11-29, from Ammar: wording of point 4 (qualification) in `02_WORK/dev_tests/README.md` fixed as Hussain asked: family matching also counts when all the words of one name are in the other. Wording only; the code and dev tests are unchanged.
