@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-29, for Ammar and Maryam, from Fatema: my extension case T-14 is written (invented MEMO-98: Amberlode passes requalification, so mechanical seals has 2 qualified suppliers and Tidewell goes from RED to AMBER), expected result first, NOT RUN. Inputs in 04_TESTS/T-14_inputs/. Pull request ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: T-05 (seals) run in V2.1: MATCH (no qualified supplier, no SINGLE SOURCE flag). T-03 to T-07 are now all run: MATCH on all five. Screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: T-03 (pumps) and T-04 (valves) run in V2.1 Part families tab: MATCH. Screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. T-05 follows. Pull request ready to merge.
 - 2026-11-29, for Ammar, from Fatema: input files for T-03 to T-05 made in 04_TESTS/T-03_inputs/ to T-05_inputs/ (invented master, log, memos, extraction CSV; checked that they load in V2.1). Fatema runs them next. Pull request ready to merge.
