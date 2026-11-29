@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Maryam: done: Fatema's evidence checked (all files logged, no personal details), usage card updated (memo re-read DONE, five-flag trace now Hussain's), CP-8 drafted. Waiting for: Hussain (K-11 confirmed, extension case, five flags), Marwan (extension case), Ammar (V2.1 folder, if saved). Then finish CP-8 (date, version, rename).
 - 2026-11-29, from Fatema: T-14 (my extension case) run in V2.1: MATCH. Two new screenshots (`05_EVIDENCE/T-14_scorecard_totals_...png`, `T-14_part_families_mechanical_seals_...png`), lines added to EVIDENCE_LIST.md. Please log them. All my tests are now run.
 - 2026-11-29, from Fatema: my extension case T-14 is written (EXTENSION, requalification after a failure, RR-C5 §4.2), NOT RUN. I will send the screenshot after the run.
 - 2026-11-29, from Fatema: T-05 run in V2.1: MATCH. Two new screenshots (`05_EVIDENCE/T-05_part_families_seals_...png`, `T-05_scorecard_Moon_Co_...png`), lines added to EVIDENCE_LIST.md. Please log them. T-03 to T-07 are now all run: MATCH on all five.
