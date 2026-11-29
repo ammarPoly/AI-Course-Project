@@ -9,6 +9,36 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Maryam: CP-8 drafted in `00_ADMIN/G05_C5-A_CP-8_DRAFT.md`: lines 1, 2, 3, 6, 7 YES; 4 and 5 NOT YET (Hussain's K-11 not confirmed; Hussain's and Marwan's extension cases). The "Version saved" box says V2.1 is not yet a folder in 03_VERSIONS; tell me if you save it. Usage card: memo re-read DONE, five-flag trace moved to Hussain. Please merge the pull request.
+- 2026-11-29, from Fatema: T-14 (my extension case) run in V2.1: MATCH. All my tests are now run: AQ-1 to AQ-5, T-01 to T-14 (T-08 to T-13 are the memo re-read). Pull request #50 ready to merge.
+- 2026-11-29, from Fatema: my extension case T-14 is written (Amberlode passes requalification in invented MEMO-98, so mechanical seals is no longer single source and Tidewell goes from RED to AMBER), expected result first, NOT RUN. Inputs in 04_TESTS/T-14_inputs/. Pull request ready to merge.
+- 2026-11-29, from Fatema: T-05 run in V2.1: MATCH (seals: no qualified supplier, no SINGLE SOURCE flag). T-03 to T-07 all MATCH. Pull request ready to merge.
+- 2026-11-29, from Fatema: T-03 and T-04 (part-family summary) run in V2.1: MATCH. T-05 follows. Pull request ready to merge.
+- 2026-11-29, from Fatema: input files for T-03 to T-05 made in 04_TESTS/T-03_inputs/ to T-05_inputs/ (invented master, log, memos and extraction CSV; all load in V2.1 with Use my own files, quotes verified). Pull request ready to merge.
+- 2026-11-29, from Fatema: your T-07 is run in V2.1: MATCH (SUP-26 Mallowmere INDEMNITY GAP, AMBER). Pull request ready to merge.
+- 2026-11-29, from Fatema: T-06 (Maryam's REFUSAL case) run in V2.1: MATCH. Pull request ready to merge.
+- 2026-11-29, from Fatema: memo re-read finished: 6 INDEPENDENT CHECK lines (T-08 to T-13), MATCH on all 6, no missed sentence in the batch CSVs. Pull request ready to merge.
+- 2026-11-29, from Fatema: AQ-5 run in V2.1: MATCH. All five AQs run on V2.1: MATCH on all five. Pull request #45 ready to merge.
+- 2026-11-29, from Fatema: AQ-4 run in V2.1: MATCH (only contradiction SUP-07, MEMO-21 governs; SUP-12 not a contradiction). Pull request #45 updated, ready to merge.
+- 2026-11-29, from Fatema: AQ-1 run in V2.1: MATCH on all 26 rows of the scorecard CSV. Pull request #45 updated, ready to merge.
+- 2026-11-29, from Fatema: AQ-3 run in V2.1: MATCH (single source SUP-05 PCB assemblies, SUP-09 mechanical seals). Pull request #45 updated, ready to merge.
+- 2026-11-29, from Fatema: AQ-2 run in V2.1: MATCH (SUP-19, 24, 25). Pull request #45 updated, ready to merge.
+- 2026-11-29, from Fatema: AQ-1 to AQ-5 expected results written in the test record (before opening V2), NOT RUN yet. Totals expected: RED 1, AMBER 6, CANNOT DETERMINE 4, GREEN 15. Pull request ready to merge.
+- 2026-11-28, from Ammar: T-07 added (Ammar's extension case, expected result written by Ammar before any run): invented MEMO-99 for SUP-26 Mallowmere with an indemnity cap of BHD 39,000. Inputs in `04_TESTS/T-07_inputs/`. Fatema: please run it with the other tests (Use my own files, Add memo and Add extraction), record the verdict and the version label, and send the screenshot to Maryam.
+- 2026-11-28, from Ammar: canvas field 7 now points to Maryam's MEMO-20 warning screenshot (`05_EVIDENCE/G05_MEMO-20_warning_2026-11-28_Maryam.png`) instead of "to add". Nothing to do.
+- 2026-11-28, from Maryam: MEMO-20 warning screenshot saved as `05_EVIDENCE/G05_MEMO-20_warning_2026-11-28_Maryam.png` and logged in EVIDENCE_LIST.md as the canvas field 7 evidence. You may want to point field 7 to it. Please merge the pull request.
+- 2026-11-28, from Maryam: logged in EVIDENCE_LIST.md: the tutor's 28 Nov reply and the V2.1 missing-memo fix ("Pack memos read: N of 24"). V2.1 is not yet saved as a folder in 03_VERSIONS; tell me if you save it so I can log it. Please merge the pull request.
+- 2026-11-28, from Ammar: tutor reply on V1 saved in 05_EVIDENCE, part-family summary marked confirmed in the canvas, version label note added to the test record. Hussain now traces the five flags and writes the new-memo intake case; Marwan writes the break-the-tool case. To do: ask the tutor in class about the built-in data on Netlify and show him V2; write your own extension case.
+- 2026-11-28, from Ammar: the page's version label is now V2.1 (top right and footer; the robot explains it). It goes up each time a new file goes on Netlify, so always write the label shown on the page in "Version tested".
+- 2026-11-28, from Ammar: fixed the gap the tutor asked about ("what does your coverage record show if the last memo isn't loaded?"): before, leaving out MEMO-24 gave "Missing numbers: none" and SUP-22 quietly went from GREEN to CANNOT DETERMINE. Now the page shows a red warning, the Memos card says how many of the 24 pack memos are missing, and the coverage record says "Pack memos read: 23 of 24. NOT READ: MEMO-24". Rule logic unchanged, dev tests pass. Upload the new index.html to the V2 Netlify site after merging.
+- 2026-11-27, from Maryam: I am waiting for you on: 1) the tutor's confirmation of the part-family summary (CP-8 waits on it); 2) any new saved version (v03 or later) and its CHANGES.md line. When each one happens, please tell Maryam so I can log it and finalize CP-8. Tell me BEFORE any long Claude run, for the usage card.
+- 2026-11-26, from Maryam: v01 line in EVIDENCE_LIST.md updated for the completed folder (00_ADMIN files and batch CSVs added 2026-11-26). Please merge the pull request.
+- 2026-11-26, from Ammar: v01 folder completed as Maryam suggested: `03_VERSIONS/v01_2026-11-25/` now also has the canvas, roles, usage card and CP-7 draft (in `00_ADMIN/`) and the 3 memo batch files (in `02_WORK/extraction/`), copied exactly as they were when v01 was saved on 25 Nov. Nothing to do.
+- 2026-11-26, from Ammar: helper robot changes (display only, rule logic unchanged, dev tests pass): new robot button next to the dark/light button turns him off or on and the page remembers the choice; on windows 1366 px wide or less he is smaller and sits in the bottom right corner so he no longer covers the AMBER tile. Upload the new index.html to the V2 Netlify site after merging.
+- 2026-11-26, from Ammar: canvas decision log has a new row (dated 2026-11-25): V2 opens with the pack files and our batch CSVs built in, own files can still be loaded as field 6 says, and the display extras (dark/light mode, background, robot) don't change any result. Nothing to do; Marwan, it's worth knowing for the demo if the tutor asks.
+- 2026-11-26, from Ammar: fixed the silent skip Maryam found: if a memo ID is not MEMO- plus digits (e.g. MEMO-T06), the page now says which memo was skipped and how to fix it. Missing memo numbers now show as a range. Rule logic unchanged, dev tests pass. Upload the new index.html to the V2 Netlify site.
+- 2026-11-26, from Maryam: while making T-06's input files we found the tool skips a memo whose ID is not "MEMO-" plus digits (e.g. "MEMO-T06") without any warning (parseMemoFile in control_tower.html). T-06 now uses MEMO-90. Could be someone's "could break the tool" extension case.
+- 2026-11-26, from Maryam: extension case T-06 (REFUSAL, RR-C5 §2) added to the test record (.md and .xlsx), expected result written by Maryam, NOT RUN. Please merge the pull request.
 - 2026-11-25, from Maryam: the tutor told the group in class that Opus 5.5 is fine for the memo batches (class date not recorded). Recorded on the usage card `00_ADMIN/G05_usage_budget_v01.md`.
 - 2026-11-25, from Maryam: CP-7 complete (all 5 lines YES), saved as `00_ADMIN/G05_C5-A_CP-7_2026-11-25.md` (renamed from the DRAFT); v01, v02, CHANGES.md, the tutor reply and the AI cross-check logged in EVIDENCE_LIST.md. Please merge the pull request. Optional: your v01 folder has the tool and 04_TESTS but not the 3 batch CSVs or the 00_ADMIN files (canvas, roles, usage card, CP-7) that K-04 pairs with CP-7; add them if you want v01 complete.
 - 2026-11-25, from Ammar: V2 is live at https://riskcontroltowerv2.netlify.app/ (V1 stays at https://riskcontroltowerv1.netlify.app/). Fatema: write AQ-1 to AQ-5 before you open the V2 link.
@@ -27,7 +57,8 @@ Newest first. Whenever someone's Claude finishes or changes something that affec
 
 - Done 2026-11-25: V2 built and in the repo (scorecard for all 26 suppliers, three flags, contradictions, status, part-family summary, new memo intake, CSV export). v01 and v02 saved in `03_VERSIONS/`. T-01 and T-02 run by Fatema: MATCH.
 - Done 2026-11-25: V2 on Netlify, https://riskcontroltowerv2.netlify.app/
-- Next: canvas decision log line, canvas field 7, CP-8 confirmation of the part-family summary.
+- Done 2026-11-26: canvas decision log line for V2 (built-in data and display extras).
+- Next: canvas field 7, CP-8 confirmation of the part-family summary.
 
 - Done: canvas drafted, roles set, to-do files, memo decision recorded in the canvas decision log (header supplier only; other mentions are notes), pull request #1 merged.
 - Done: first slice of the tool built (load files, §2 matching, coverage, coverage record). You ran it on the real files on 2026-11-23: 26 suppliers, 23 log rows, 24 memos, none missing. The coverage record is in `05_EVIDENCE/`.

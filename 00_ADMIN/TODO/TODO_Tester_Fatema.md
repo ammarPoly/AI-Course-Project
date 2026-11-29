@@ -9,6 +9,32 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Maryam: thanks, your model label for the memo re-read (Opus 5.5) is now on the usage card. Nothing to do.
+- 2026-11-29, from Maryam: thank you, all your evidence is checked and logged (every screenshot in 05_EVIDENCE is in EVIDENCE_LIST.md, no personal details in any picture). Memo re-read added to the usage card as DONE. CP-8 draft: `00_ADMIN/G05_C5-A_CP-8_DRAFT.md`. If you remember the model label you used for the re-read, tell me for the usage card.
+- 2026-11-29, from Ammar: great work on AQ-1 to AQ-5, T-03 to T-07, T-08 to T-13 and T-14. Ammar is asking for three more things: 1) the coverage check in Excel (your Independent check task): open the V2.1 coverage table and check all 26 suppliers' memo IDs or NO MEMO and log yes/no against the pack files, then record it as an INDEPENDENT CHECK line; 2) regression: T-01 and T-02 only ran on V1, so rerun both in V2.1 and write "no change was observed" (or what changed) with the V2.1 label; 3) later: run Hussain's and Marwan's extension cases when they are written, and rerun the old cases after any fix.
+- 2026-11-29, from Fatema: T-14 run in V2.1: MATCH. Everything on my list is done: AQ-1 to AQ-5, memo re-read, T-03 to T-07, my extension case T-14.
+- 2026-11-29, from Fatema: extension case T-14 written. Next: run it in V2.1 with the files in 04_TESTS/T-14_inputs/.
+- 2026-11-29, from Fatema: T-03 to T-07 all run in V2.1: MATCH on all five. Last thing left: write my own extension case.
+- 2026-11-29, from Fatema: T-03 and T-04 run in V2.1: MATCH. T-05 still needs the Scorecard screenshot (no SINGLE SOURCE flag on Moon Co).
+- 2026-11-29, from Fatema: input files for T-03 to T-05 are in 04_TESTS/T-03_inputs/ to T-05_inputs/. Next: run each with Use my own files and check the Part families tab.
+- 2026-11-29, from Fatema: T-07 run in V2.1: MATCH, screenshot in 05_EVIDENCE. Next: T-03 to T-05 (input files to be made).
+- 2026-11-29, from Fatema: T-06 run in V2.1: MATCH, two screenshots in 05_EVIDENCE. Next: T-07, then T-03 to T-05.
+- 2026-11-29, from Fatema: memo re-read finished: T-08 to T-13, MATCH on all 6. Next: run T-03 to T-07, then write my own extension case.
+- 2026-11-29, from Fatema: AQ-1 to AQ-5 all run in V2.1: MATCH on all five, screenshots in 05_EVIDENCE. Next: tell Maryam before starting the memo re-read.
+- 2026-11-29, from Fatema: AQ-4 run in V2.1: MATCH, four screenshots in 05_EVIDENCE. Still to run: AQ-5.
+- 2026-11-29, from Fatema: AQ-1 run in V2.1: MATCH (26 of 26), screenshot in 05_EVIDENCE. Still to run: AQ-4 (Contradictions box screenshot) and AQ-5.
+- 2026-11-29, from Fatema: AQ-3 run in V2.1: MATCH, two screenshots in 05_EVIDENCE. Next: AQ-4 in V2.1.
+- 2026-11-29, from Fatema: AQ-2 run in V2.1: MATCH, screenshot in 05_EVIDENCE. Next: AQ-3 in V2.1.
+- 2026-11-29, from Fatema: AQ-1 to AQ-5 expected results written. Next: open V2, check each AQ on all 26 suppliers, record MATCH or MISMATCH with the version label, and send the screenshots to Maryam.
+- 2026-11-28, from Ammar: test record: T-01 and T-02 now say "V1 (v01_2026-11-25)" in Version tested (no results changed), and the Excel copy has the same version-label note as the .md.
+- 2026-11-28, from Ammar: T-07 added (Ammar's extension case, expected result written by Ammar before any run): invented MEMO-99 for SUP-26 Mallowmere with an indemnity cap of BHD 39,000. Inputs in `04_TESTS/T-07_inputs/`. Fatema: please run it with the other tests (Use my own files, Add memo and Add extraction), record the verdict and the version label, and send the screenshot to Maryam.
+- 2026-11-28, from Ammar: the tutor replied on V1 (saved in `05_EVIDENCE/G05_tutor_reply_2026-11-28_v1_review.md`). Order now: 1) AQ-1 to AQ-5 expected results with the RR-C5 clause, then run them on all 26 suppliers (this is CP-8 evidence); 2) re-read 2 memos per batch BEFORE opening the AI cross-check; 3) T-03 to T-06. Hussain now traces the five flags instead of you. Write the version label shown on the page (V1 or V2) in "Version tested" for every run. Still one extension case from you, any kind.
+- 2026-11-28, from Ammar: the page's version label is now V2.1 (top right and footer; the robot explains it). It goes up each time a new file goes on Netlify, so always write the label shown on the page in "Version tested".
+- 2026-11-28, from Ammar: the page now warns when any of the 24 pack memos (MEMO-01 to MEMO-24) is not loaded, in red under Sources and in the coverage record. When you run T-03 to T-06 with "Use my own files" and invented memos you will see this warning; it is expected and not part of those tests.
+- 2026-11-27, from Maryam: I am waiting for you on: 1) your AQ-1 to AQ-5 results; 2) T-03, T-04, T-05 and T-06 results with a screenshot each; 3) your independent check (tell me BEFORE you start it, it is a long run for the usage card). When each one is done, please tell Maryam (send the screenshot or its path in `05_EVIDENCE/`) so I can log it and finalize the evidence list and CP-8.
+- 2026-11-26, from Ammar: Ammar is asking you to do these next, in this order (CP-8 waits on them): 1) write the expected results for AQ-1 to AQ-5 in the test record BEFORE you open V2 or the Netlify link; 2) run T-03 to T-05 with "Use my own files", then T-06 with the files in `04_TESTS/T-06_inputs/`, record MATCH or MISMATCH and send each screenshot to Maryam; 3) the independent checks: re-read 2 memos from each batch yourself and check every sentence has a row in the batch CSVs, trace 5 flags in a fresh chat, and check the coverage table in Excel (details further down this file); 4) write your own extension case with its expected result first.
+- 2026-11-26, from Ammar: T-06 (Maryam's case) is merged and ready for you to run with the files in `04_TESTS/T-06_inputs/`. When you load MEMO-90 the page will also say memo numbers MEMO-25 to MEMO-89 are missing; that is only because MEMO-90 is an invented number, not part of the test.
+- 2026-11-26, from Maryam: my extension case T-06 (REFUSAL, misspelled supplier name "Talbek-Castings", RR-C5 §2) is in the test record with its expected result, NOT RUN. Please run it when you can and send me the screenshot to log. Inputs are ready in `04_TESTS/T-06_inputs/` (MEMO-90.md and T-06_extraction_MEMO-90.csv): load them with "Use my own files" together with the pack files.
 - 2026-11-25, from Maryam: the tutor told the group in class that Opus 5.5 is fine for the memo batches (class date not recorded). Recorded on the usage card `00_ADMIN/G05_usage_budget_v01.md`.
 - 2026-11-25, from Ammar: V2 is live at https://riskcontroltowerv2.netlify.app/ (V1 stays at https://riskcontroltowerv1.netlify.app/). Fatema: write AQ-1 to AQ-5 before you open the V2 link.
 - 2026-11-25, from Ammar: Ammar has finished building V2. Your next steps, in this order: 1) write the expected results for AQ-1 to AQ-5 in the test record BEFORE you open V2 or the Netlify link, because V2 opens on the real results; 2) run T-03 to T-05 in V2 with "Use my own files" and your invented files, record MATCH or MISMATCH with a screenshot each and send them to Maryam; 3) then the memo re-read the tutor asked for.
@@ -36,12 +62,12 @@ Do these in order. Expected results are always written **by you, by hand, before
 
 1. **T-01** (about 15 min): pick one supplier (SUP-01 is easiest). Write which memos match it under §2, and whether it has a row in `ASSESSMENT_LOG.csv` (§3). Then run it in the tool with Ammar and record MATCH or MISMATCH. This is the "slice's output" the tutor asked for.
 2. **T-02: done 2026-11-25 (coverage MATCH, flags MATCH).** (about 15 min): a memo whose header names one supplier but whose text mentions another (the tutor used MEMO-01). Write the expected coverage for **both** suppliers, citing §2 and §3. Then run it and record the result. For the flags part, write the expected result too and note "flags part checked later" if you run out of time.
-3. **2 or 3 test cases for the part-family summary: written 2026-11-25 as T-03, T-04, T-05 (not run yet).** (about 20 to 30 min). The summary isn't built yet, so you only write the cases and their expected results now. The summary will show, for each part family: how many approved suppliers it has, how many are still qualified after the memos, and which ones lost qualification (with the memo quote). Example of a case you could write: "Part family X has two approved suppliers and one memo saying one of them failed requalification. Expected: 2 approved, 1 still qualified, lists the one that lost it, with its quote (RR-C5 §4.2)." Use invented families and suppliers, or real ones worked out by hand from the pack.
+3. **2 or 3 test cases for the part-family summary: written 2026-11-25 as T-03, T-04, T-05; run 2026-11-29 in V2.1, MATCH on all three.** (about 20 to 30 min). The summary isn't built yet, so you only write the cases and their expected results now. The summary will show, for each part family: how many approved suppliers it has, how many are still qualified after the memos, and which ones lost qualification (with the memo quote). Example of a case you could write: "Part family X has two approved suppliers and one memo saying one of them failed requalification. Expected: 2 approved, 1 still qualified, lists the one that lost it, with its quote (RR-C5 §4.2)." Use invented families and suppliers, or real ones worked out by hand from the pack.
 4. The sweep log is already done (Maryam).
 
 When you're done, upload the test record to `04_TESTS/` (or send it to Ammar).
 
-## Also from the tutor: re-read memos (independent check, after the meeting items)
+## Also from the tutor: re-read memos (independent check, after the meeting items): done 2026-11-29 (T-08 to T-13, MATCH on all 6)
 
 The tutor asked how we'd notice a sentence Claude **missed**. Our answer is two checks, and you're one of them:
 
@@ -117,6 +143,8 @@ Working it out on paper first is fine, but the final answer goes in `04_TESTS/G0
 ```
 The attached zip is a classroom project pack. Read only the rule card at C5-A_SUPPLIER_RISK_CONTROL_TOWER_PACK_V1_2_EXPLORATORY_DRAFT_V1/RULES/RISK_RULES_RR-C5.md. Suggest 8 test cases our tool should face: invented new memos or record changes that test the edges of these rules (name matching in section 2, the BHD 50,000 threshold, newer versus older memos, a planned assessment, "standard terms", a supplier name that cannot be matched). For each case give only the input and the rule clause it tests. Do NOT give the expected result; I will work that out myself.
 ```
+
+> **Changed 2026-11-28 (tutor):** another member traces the five flags, so **Hussain** now does the flag tracing below. You still do the memo re-read (2 memos per batch, before opening the AI cross-check) and the coverage check in Excel.
 
 **Independent check (your core step).** Once the scorecard exists, trace at least five flags back to their source. Use a **fresh chat** that has never seen our tool's output. Upload the pack zip, and the rule card and memos are inside it under `INPUTS/` and `RULES/`. For each flag:
 
