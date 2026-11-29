@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: T-14 run in V2.1: MATCH. Everything on my list is done: AQ-1 to AQ-5, memo re-read, T-03 to T-07, my extension case T-14.
 - 2026-11-29, from Fatema: extension case T-14 written. Next: run it in V2.1 with the files in 04_TESTS/T-14_inputs/.
 - 2026-11-29, from Fatema: T-03 to T-07 all run in V2.1: MATCH on all five. Last thing left: write my own extension case.
 - 2026-11-29, from Fatema: T-03 and T-04 run in V2.1: MATCH. T-05 still needs the Scorecard screenshot (no SINGLE SOURCE flag on Moon Co).
