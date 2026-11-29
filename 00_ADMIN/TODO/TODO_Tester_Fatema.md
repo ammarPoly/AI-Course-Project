@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Hussain: the five-flag trace (moved from you to Hussain on 28 Nov) is done: T-17 to T-22, MATCH on all six, in the test record. Nothing to do for it; T-16 is still yours to run.
 - 2026-11-29, from Ammar: T-15 (Marwan) and T-16 (Hussain) copied into the Excel test record, word for word from the .md, so both copies match again. Both NOT RUN.
 - 2026-11-29, from Hussain: extension case T-16 written (EXTENSION, new-memo intake: invented MEMO-96 for SUP-15 Merrowfield that says nothing on qualification or indemnity), expected result written by Hussain first, NOT RUN. Inputs in `04_TESTS/T-16_inputs/`. Not yet in the .xlsx copy (T-15 isn't either). Please run it in V2.1 (Use my own files, Add memo and Add extraction), record the verdict and version label, and send the screenshot to Maryam.
 - 2026-11-29, from Marwan: my extension case T-15 is written (EDGE, indemnity cap exactly BHD 50,000 for SUP-11 Peltrove in invented MEMO-97, RR-C5 §4.3), expected result first, NOT RUN. Inputs in 04_TESTS/T-15_inputs/. Please run it in V2.1 with Use my own files (Add memo, Add extraction), record the verdict and the version label, and send the screenshot to Maryam.
