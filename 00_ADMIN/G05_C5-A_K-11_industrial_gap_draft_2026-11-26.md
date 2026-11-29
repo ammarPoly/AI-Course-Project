@@ -1,6 +1,6 @@
-# K-11 Industrial-gap panel: Group 5, C5-A Supplier Risk Control Tower (DRAFT)
+# K-11 Industrial-gap panel: Group 5, C5-A Supplier Risk Control Tower
 
-**Status: DRAFT, prepared by Hussain's Claude on 2026-11-26. Not yet confirmed by Hussain.** Built from canvas field 11 and what the tool does now. No real company, product or statistic is named.
+**Status: Confirmed by Hussain, 2026-11-29.** Drafted by Hussain's Claude on 2026-11-26; Hussain read it and agreed with it as written. Built from canvas field 11 and what the tool does now. No real company, product or statistic is named.
 
 | Line | Our entry |
 |---|---|

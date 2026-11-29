@@ -1,12 +1,12 @@
-# Hussain's review: MEMO-20 warning and rule choices (DRAFT)
+# Hussain's review: MEMO-20 warning and rule choices
 
-**Status: DRAFT, prepared by Hussain's Claude on 2026-11-26. Not yet confirmed by Hussain.** Hussain reads it, changes anything he disagrees with, then changes the status line to "Confirmed by Hussain, <date>".
+**Status: Confirmed by Hussain, 2026-11-29.** Drafted by Hussain's Claude on 2026-11-26; Hussain read it and agreed with it as written.
 
 Sources used: `RULES/RISK_RULES_RR-C5.md`, `INPUTS/SUPPLIER_MASTER.csv`, `INPUTS/MEMOS/MEMO-20.md`, `02_WORK/dev_tests/README.md`, the code in `02_WORK/control_tower.html`. Dev tests run on 2026-11-26: all passed. This file shows no flags, statuses or scorecard results.
 
 ## 1. MEMO-20 warning ("bronze range" vs "impellers")
 
-**Proposed answer: agree. The tool is right not to apply this row.**
+**Answer: agree. The tool is right not to apply this row.**
 
 - MEMO-20 sentence: "Quillmarsh supplies composite impellers for the small-pump range and is qualified for our bronze range as overflow."
 - Master: SUP-20 Quillmarsh Impeller Co. has one family, `impellers`.
@@ -16,7 +16,7 @@ Sources used: `RULES/RISK_RULES_RR-C5.md`, `INPUTS/SUPPLIER_MASTER.csv`, `INPUTS
 
 ## 2. Rule choices in `02_WORK/dev_tests/README.md`
 
-| # | Choice | Proposed answer | Reason |
+| # | Choice | Answer | Reason |
 |---|---|---|---|
 | 1 | Only VERIFIED rows from a memo matched to the supplier, and only sentences about the header supplier; NOT STATED or a short form of the header name counts as the header supplier | Agree | Follows §2 and the tutor ruling of 2026-11-23. The code accepts a short form only when its words are the first words of the header or master name ("Amberlode" for "Amberlode Sealing"). Known weak spot (already in the decision log): a side sentence marked NOT STATED would count for the header supplier, so the independent re-read has to catch it. |
 | 2 | NO CLAUSE and CAP state an indemnity position; STANDARD TERMS and OTHER do not, so a newer one does not replace an older stated position | Agree | §4.3 reads the newest memo "that states an indemnity position" and lists "standard terms apply" under "no memo states the position". So a "standard terms" memo counts like silence. Worth saying in the demo, because a reader might expect the newer memo to win. |
