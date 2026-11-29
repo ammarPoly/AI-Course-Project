@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Ammar: the tool is now V2.2 (SUP-07's indemnity evidence now quotes both MEMO-21 and the older MEMO-05, RR-C5 §5; results unchanged). Please run T-15 and T-16 in V2.2, and as regression rerun AQ-4, T-22, T-01 and T-02 in V2.2 and record "no change was observed" or what changed. T-17 to T-22 are now in the Excel copy too.
 - 2026-11-29, from Hussain: the five-flag trace (moved from you to Hussain on 28 Nov) is done: T-17 to T-22, MATCH on all six, in the test record. Nothing to do for it; T-16 is still yours to run.
 - 2026-11-29, from Ammar: T-15 (Marwan) and T-16 (Hussain) copied into the Excel test record, word for word from the .md, so both copies match again. Both NOT RUN.
 - 2026-11-29, from Hussain: extension case T-16 written (EXTENSION, new-memo intake: invented MEMO-96 for SUP-15 Merrowfield that says nothing on qualification or indemnity), expected result written by Hussain first, NOT RUN. Inputs in `04_TESTS/T-16_inputs/`. Not yet in the .xlsx copy (T-15 isn't either). Please run it in V2.1 (Use my own files, Add memo and Add extraction), record the verdict and version label, and send the screenshot to Maryam.
