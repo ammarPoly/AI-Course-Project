@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Hussain: status updated; every task the group gave Hussain is done (MEMO-20 check, rule review, field 7, K-11, T-16, five-flag trace T-17 to T-22). Nothing to do except the ongoing source questions.
 - 2026-11-29, from Ammar: T-15 (Marwan) and T-16 (Hussain) copied into the Excel test record, word for word from the .md, so both copies match again. Both NOT RUN.
 - 2026-11-29, from Ammar: wording of point 4 (qualification) in `02_WORK/dev_tests/README.md` fixed as Hussain asked: family matching also counts when all the words of one name are in the other. Wording only; the code and dev tests are unchanged.
 - 2026-11-29, from Maryam: CP-8 draft (`00_ADMIN/G05_C5-A_CP-8_DRAFT.md`) is waiting for you on three lines: 1) confirm your K-11 industrial gap draft and get it merged (line 4); 2) write your extension case, new-memo intake, expected result first (line 5); 3) trace five flags in a fresh chat (independent check; now on the usage card as yours, PLANNED). Please tell Maryam when each is done, and before you start the five-flag trace.
@@ -23,10 +24,19 @@ Newest first. Whenever someone's Claude finishes or changes something that affec
 - 2026-11-25, from Ammar: your next tasks are in your file: review the rule choices in `02_WORK/dev_tests/README.md`, draft the industrial gap (K-11), and write one extension case with its expected result.
 - 2026-11-25, from Ammar: your old branch with the extra batch 1 copy in `03_VERSIONS/` was deleted on purpose. Your batch 1 is safe in `02_WORK/extraction/`.
 
-## Status (updated 2026-11-23)
+## Status (updated 2026-11-29)
 
-- Your tutor question is answered. The tutor ruled that a memo counts only for the supplier in its header (RR-C5 §2: the supplier "as the buyer wrote it"). So MEMO-01 is a Corranby memo only, and its sentence about Talbeck isn't used for Talbeck. It's in the canvas decision log.
-- **Your main job now is memo batch 1** (below, under Week 8). Please run it soon: the flags can't be built until the batch CSVs exist.
+All tasks the group gave you are done. Nothing is waiting on you.
+
+- ~~Memo batch 1~~ **Done 2026-11-23.** `02_WORK/extraction/BATCH_1_Hussain_2026-11-23.csv`, chat in `05_EVIDENCE/`, sweep log SW-02.
+- ~~MEMO-20 check and rule review~~ **Done 2026-11-29**, merged (pull request #56): `00_ADMIN/G05_C5-A_Hussain_review_draft_2026-11-26.md`.
+- ~~Check canvas field 7~~ **Done 2026-11-29**, merged (pull request #56).
+- ~~Industrial gap (K-11)~~ **Done 2026-11-29**, merged (pull request #56): `00_ADMIN/G05_C5-A_K-11_industrial_gap_draft_2026-11-26.md`.
+- ~~Extension case, new-memo intake~~ **Done 2026-11-29**, merged (pull request #58): T-16, expected result written by you first. Fatema runs it.
+- ~~Five-flag trace (independent check)~~ **Done 2026-11-29**: T-17 to T-22, MATCH on all six, chat in `05_EVIDENCE/T-17_to_T-22_flag_trace_2026-11-29_Hussain_chat.md` (pull request #60).
+- Still yours, ongoing: answer "where does this come from?" questions (see "Your other Week 8 job" below).
+- Week 7 items 1 to 3 below are not ticked. Tick them if you have done them.
+- For the record: the tutor ruled that a memo counts only for the supplier in its header (RR-C5 §2). It's in the canvas decision log.
 
 ## Step by step: from where to where
 
