@@ -9,6 +9,10 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: T-14 (my extension case) run in V2.1: MATCH. All my tests are now run: AQ-1 to AQ-5, T-01 to T-14 (T-08 to T-13 are the memo re-read). Pull request #50 ready to merge.
+- 2026-11-29, from Fatema: my extension case T-14 is written (Amberlode passes requalification in invented MEMO-98, so mechanical seals is no longer single source and Tidewell goes from RED to AMBER), expected result first, NOT RUN. Inputs in 04_TESTS/T-14_inputs/. Pull request ready to merge.
+- 2026-11-29, from Fatema: T-05 run in V2.1: MATCH (seals: no qualified supplier, no SINGLE SOURCE flag). T-03 to T-07 all MATCH. Pull request ready to merge.
+- 2026-11-29, from Fatema: T-03 and T-04 (part-family summary) run in V2.1: MATCH. T-05 follows. Pull request ready to merge.
 - 2026-11-29, from Fatema: input files for T-03 to T-05 made in 04_TESTS/T-03_inputs/ to T-05_inputs/ (invented master, log, memos and extraction CSV; all load in V2.1 with Use my own files, quotes verified). Pull request ready to merge.
 - 2026-11-29, from Fatema: your T-07 is run in V2.1: MATCH (SUP-26 Mallowmere INDEMNITY GAP, AMBER). Pull request ready to merge.
 - 2026-11-29, from Fatema: T-06 (Maryam's REFUSAL case) run in V2.1: MATCH. Pull request ready to merge.

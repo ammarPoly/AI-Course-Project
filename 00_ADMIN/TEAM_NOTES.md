@@ -4,6 +4,10 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-29, for Ammar and Maryam, from Fatema: T-14 (my extension case) run in V2.1: MATCH (RED 0, AMBER 7; mechanical seals 2 still qualified). All my tests are now run and MATCH: AQ-1 to AQ-5, T-01 to T-14. Screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request #50 ready to merge.
+- 2026-11-29, for Ammar and Maryam, from Fatema: my extension case T-14 is written (invented MEMO-98: Amberlode passes requalification, so mechanical seals has 2 qualified suppliers and Tidewell goes from RED to AMBER), expected result first, NOT RUN. Inputs in 04_TESTS/T-14_inputs/. Pull request ready to merge.
+- 2026-11-29, for Ammar and Maryam, from Fatema: T-05 (seals) run in V2.1: MATCH (no qualified supplier, no SINGLE SOURCE flag). T-03 to T-07 are now all run: MATCH on all five. Screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request ready to merge.
+- 2026-11-29, for Ammar and Maryam, from Fatema: T-03 (pumps) and T-04 (valves) run in V2.1 Part families tab: MATCH. Screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. T-05 follows. Pull request ready to merge.
 - 2026-11-29, for Ammar, from Fatema: input files for T-03 to T-05 made in 04_TESTS/T-03_inputs/ to T-05_inputs/ (invented master, log, memos, extraction CSV; checked that they load in V2.1). Fatema runs them next. Pull request ready to merge.
 - 2026-11-29, for Ammar and Maryam, from Fatema: T-07 (Ammar's case) run in V2.1: MATCH (SUP-26 Mallowmere INDEMNITY GAP, AMBER). Screenshot `05_EVIDENCE/T-07_scorecard_SUP-26_V2.1_2026-11-29_Fatema.png`, logged in EVIDENCE_LIST.md. Pull request ready to merge.
 - 2026-11-29, for Maryam and Ammar, from Fatema: T-06 (Maryam's REFUSAL case) run in V2.1: MATCH. MEMO-90 "Talbek-Castings" is CANNOT DETERMINE (match); SUP-02 unchanged (NO GAP, GREEN). Two screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request ready to merge.

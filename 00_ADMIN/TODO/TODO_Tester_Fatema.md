@@ -9,6 +9,10 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-29, from Fatema: T-14 run in V2.1: MATCH. Everything on my list is done: AQ-1 to AQ-5, memo re-read, T-03 to T-07, my extension case T-14.
+- 2026-11-29, from Fatema: extension case T-14 written. Next: run it in V2.1 with the files in 04_TESTS/T-14_inputs/.
+- 2026-11-29, from Fatema: T-03 to T-07 all run in V2.1: MATCH on all five. Last thing left: write my own extension case.
+- 2026-11-29, from Fatema: T-03 and T-04 run in V2.1: MATCH. T-05 still needs the Scorecard screenshot (no SINGLE SOURCE flag on Moon Co).
 - 2026-11-29, from Fatema: input files for T-03 to T-05 are in 04_TESTS/T-03_inputs/ to T-05_inputs/. Next: run each with Use my own files and check the Part families tab.
 - 2026-11-29, from Fatema: T-07 run in V2.1: MATCH, screenshot in 05_EVIDENCE. Next: T-03 to T-05 (input files to be made).
 - 2026-11-29, from Fatema: T-06 run in V2.1: MATCH, two screenshots in 05_EVIDENCE. Next: T-07, then T-03 to T-05.
@@ -55,7 +59,7 @@ Do these in order. Expected results are always written **by you, by hand, before
 
 1. **T-01** (about 15 min): pick one supplier (SUP-01 is easiest). Write which memos match it under §2, and whether it has a row in `ASSESSMENT_LOG.csv` (§3). Then run it in the tool with Ammar and record MATCH or MISMATCH. This is the "slice's output" the tutor asked for.
 2. **T-02: done 2026-11-25 (coverage MATCH, flags MATCH).** (about 15 min): a memo whose header names one supplier but whose text mentions another (the tutor used MEMO-01). Write the expected coverage for **both** suppliers, citing §2 and §3. Then run it and record the result. For the flags part, write the expected result too and note "flags part checked later" if you run out of time.
-3. **2 or 3 test cases for the part-family summary: written 2026-11-25 as T-03, T-04, T-05 (not run yet).** (about 20 to 30 min). The summary isn't built yet, so you only write the cases and their expected results now. The summary will show, for each part family: how many approved suppliers it has, how many are still qualified after the memos, and which ones lost qualification (with the memo quote). Example of a case you could write: "Part family X has two approved suppliers and one memo saying one of them failed requalification. Expected: 2 approved, 1 still qualified, lists the one that lost it, with its quote (RR-C5 §4.2)." Use invented families and suppliers, or real ones worked out by hand from the pack.
+3. **2 or 3 test cases for the part-family summary: written 2026-11-25 as T-03, T-04, T-05; run 2026-11-29 in V2.1, MATCH on all three.** (about 20 to 30 min). The summary isn't built yet, so you only write the cases and their expected results now. The summary will show, for each part family: how many approved suppliers it has, how many are still qualified after the memos, and which ones lost qualification (with the memo quote). Example of a case you could write: "Part family X has two approved suppliers and one memo saying one of them failed requalification. Expected: 2 approved, 1 still qualified, lists the one that lost it, with its quote (RR-C5 §4.2)." Use invented families and suppliers, or real ones worked out by hand from the pack.
 4. The sweep log is already done (Maryam).
 
 When you're done, upload the test record to `04_TESTS/` (or send it to Ammar).
