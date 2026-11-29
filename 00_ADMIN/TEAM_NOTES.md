@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-29, for Hussain, from Ammar: wording of point 4 (qualification) in `02_WORK/dev_tests/README.md` fixed as Hussain asked: family matching also counts when all the words of one name are in the other. Wording only; the code and dev tests are unchanged.
 - 2026-11-29, for Fatema, Maryam and Ammar, from Marwan: my extension case T-15 is written (EDGE, indemnity cap exactly BHD 50,000 for SUP-11 Peltrove in invented MEMO-97, RR-C5 §4.3), expected result first, NOT RUN. Inputs in 04_TESTS/T-15_inputs/. Fatema: please run it in V2.1 with Use my own files (Add memo, Add extraction). Pull request #55 ready to merge.
 - 2026-11-29, for Maryam, from Marwan: six answers draft is done, in `06_SHOWCASE/six_answers_draft_v01.md` (uploaded 2026-11-23). My extension case (could break the tool) is not written yet; I will tell you when it is. Please log the six answers.
 - 2026-11-29, for Fatema, from Maryam: model label for the memo re-read (Opus 5.5, reported by Fatema) added to the usage card. Nothing to do.
