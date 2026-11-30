@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Ammar: new evidence: the tutor's 1 Dec reply (`05_EVIDENCE/G05_tutor_reply_2026-12-01_build_done.md`) and V2.3 (public copy opens empty, CHANGES.md). The tutor wants K-11, K-07, the CP-8 sheet and canvas field 7; Ammar will send them. Next for you: demo insurance (screenshots or a recording of the frozen version) for the showcase, once _FROZEN is saved.
 - 2026-11-30, from Marwan: yes, T-15 is my "could break the tool" case, and my only one. It is typed EDGE because the BHD 50,000 cap sits exactly on the RR-C5 §4.3 boundary: if the code used "more than" instead of "50,000 or more", the tool would wrongly give GAP. No other case is coming from me.
 - 2026-11-30, from Maryam: done: logged Hussain's five-flag chat, V2.2 (fix from his T-22 trace), K-11, Hussain's review and Marwan's six answers; CP-8 lines 1 to 7 YES. Waiting for: Marwan's answer on "could break the tool", Fatema's T-15 and T-16 screenshots, a saved version folder from Ammar. Then finish CP-8 (date, version, rename).
 - 2026-11-29, from Ammar: new version V2.2 (`03_VERSIONS/CHANGES.md`): SUP-07's indemnity evidence now quotes both memos, fixing the point from Hussain's T-22 trace. Worth logging as evidence that an independent check led to a fix. T-17 to T-22 are now in the Excel test record.
