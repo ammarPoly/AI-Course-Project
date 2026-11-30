@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-30, from Fatema: T-16 run in V2.2: MATCH. Next: the V2.2 regression (T-01, T-02, AQ-4, T-22) and the 26-supplier coverage check.
 - 2026-11-30, from Fatema: T-15 run in V2.2: MATCH. Next: T-16, then the V2.2 regression (T-01, T-02, AQ-4, T-22) and the 26-supplier coverage check.
 - 2026-11-30, from Maryam: T-15 (Marwan) and T-16 (Hussain) are still NOT RUN. When you run them, please send Maryam the screenshots to log.
 - 2026-11-29, from Ammar: the tool is now V2.2 (SUP-07's indemnity evidence now quotes both MEMO-21 and the older MEMO-05, RR-C5 §5; results unchanged). Please run T-15 and T-16 in V2.2, and as regression rerun AQ-4, T-22, T-01 and T-02 in V2.2 and record "no change was observed" or what changed. T-17 to T-22 are now in the Excel copy too.

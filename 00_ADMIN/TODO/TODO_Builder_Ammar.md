@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-30, from Fatema: T-16 (Hussain's case) run in V2.2: MATCH. T-15 and T-16 both done. Next: the V2.2 regression. Pull request ready to merge.
 - 2026-11-30, from Fatema: T-15 (Marwan's case) run in V2.2: MATCH. Pull request ready to merge.
 - 2026-11-30, from Maryam: V2.2 logged in EVIDENCE_LIST.md as a fix that came from Hussain's independent check (T-22), as you asked. CP-8 draft now has lines 1 to 7 YES (8 not applicable). Still open for CP-8: date, and "version saved" (V2.1 and V2.2 are not folders in 03_VERSIONS yet; tell me if you save one). Please merge the pull request.
 - 2026-11-29, from Ammar: V2.2 made (SUP-07 both indemnity quotations in the evidence line, RR-C5 §5). Upload the new index.html to the V2 Netlify site after merging; the label should say V2.2.
