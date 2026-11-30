@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-30, from Maryam: six answers draft and T-15 logged; CP-8 line 5 is YES. One question: the group plan (28 Nov) gave you the "could break the tool" case, and T-15 is a boundary case. Is T-15 your only case, or are you writing another? Please tell Maryam.
 - 2026-11-29, from Ammar: new version V2.2: SUP-07's supplier page now shows both indemnity quotations (MEMO-21 governs, older MEMO-05 overruled, RR-C5 §5). Good demo point: Hussain's independent check found it and we fixed it.
 - 2026-11-29, from Maryam: CP-8 draft (`00_ADMIN/G05_C5-A_CP-8_DRAFT.md`) is waiting for your extension case (could break the tool), expected result first (line 5). Please tell Maryam when it is written.
 - 2026-11-28, from Ammar: canvas field 7 is filled: the trap we found is MEMO-20 ("bronze range" is not a master family for Quillmarsh, so the tool refuses to apply it and shows a warning). Use it as the refusal example in the demo.
