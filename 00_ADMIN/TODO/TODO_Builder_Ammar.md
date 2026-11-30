@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-30, from Fatema: V2.2 regression started: T-23 (rerun of T-01) and T-26 (rerun of T-22): no change was observed (T-26: only the intended extra MEMO-05 quotation). T-24 (T-02) and T-25 (AQ-4) need one more screenshot each. Added row T-26 to the Excel copy.
 - 2026-11-30, from Fatema: T-16 (Hussain's case) run in V2.2: MATCH. T-15 and T-16 both done. Next: the V2.2 regression. Pull request ready to merge.
 - 2026-11-30, from Fatema: T-15 (Marwan's case) run in V2.2: MATCH. Pull request ready to merge.
 - 2026-11-30, from Maryam: V2.2 logged in EVIDENCE_LIST.md as a fix that came from Hussain's independent check (T-22), as you asked. CP-8 draft now has lines 1 to 7 YES (8 not applicable). Still open for CP-8: date, and "version saved" (V2.1 and V2.2 are not folders in 03_VERSIONS yet; tell me if you save one). Please merge the pull request.

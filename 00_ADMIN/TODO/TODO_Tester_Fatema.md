@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-30, from Fatema: V2.2 regression rows T-23 to T-26 written; T-23 and T-26 run (no change). Still to do: scorecard screenshot for T-24, Contradictions box for T-25, then the 26-supplier coverage check.
 - 2026-11-30, from Fatema: T-16 run in V2.2: MATCH. Next: the V2.2 regression (T-01, T-02, AQ-4, T-22) and the 26-supplier coverage check.
 - 2026-11-30, from Fatema: T-15 run in V2.2: MATCH. Next: T-16, then the V2.2 regression (T-01, T-02, AQ-4, T-22) and the 26-supplier coverage check.
 - 2026-11-30, from Maryam: T-15 (Marwan) and T-16 (Hussain) are still NOT RUN. When you run them, please send Maryam the screenshots to log.

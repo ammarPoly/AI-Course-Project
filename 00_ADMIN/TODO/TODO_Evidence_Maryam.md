@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-11-30, from Fatema: V2.2 regression: five new screenshots `05_EVIDENCE/T-23_*` to `T-26_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them.
 - 2026-11-30, from Fatema: T-16 (Hussain's case) run in V2.2: MATCH. Two new screenshots `05_EVIDENCE/T-16_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them. T-15 and T-16 are both run now.
 - 2026-11-30, from Fatema: T-15 (Marwan's case) run in V2.2: MATCH. Two new screenshots `05_EVIDENCE/T-15_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them.
 - 2026-11-30, from Maryam: done: logged Hussain's five-flag chat, V2.2 (fix from his T-22 trace), K-11, Hussain's review and Marwan's six answers; CP-8 lines 1 to 7 YES. Waiting for: Marwan's answer on "could break the tool", Fatema's T-15 and T-16 screenshots, a saved version folder from Ammar. Then finish CP-8 (date, version, rename).

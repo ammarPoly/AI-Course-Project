@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-30, for Ammar and Maryam, from Fatema: V2.2 regression: T-23 (rerun of T-01) and T-26 (rerun of T-22) run, no change was observed (T-26 shows only the intended extra MEMO-05 quotation). T-24 (T-02) and T-25 (AQ-4) written, one screenshot each still to come. Screenshots in 05_EVIDENCE.
 - 2026-11-30, for Hussain, Maryam and Ammar, from Fatema: T-16 (Hussain's new-memo intake case) run in V2.2: MATCH (SUP-15 Merrowfield stays GAP from MEMO-15, AMBER; MEMO-96 NOT STATED). Two screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request ready to merge.
 - 2026-11-30, for Marwan, Maryam and Ammar, from Fatema: T-15 (Marwan's EDGE case) run in V2.2: MATCH (SUP-11 Peltrove NO GAP from MEMO-97, cap exactly BHD 50,000, GREEN). Two screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request ready to merge.
 - 2026-11-30, for everyone, from Maryam: CP-8 draft updated: lines 1 to 7 YES (K-11 confirmed, every member has an extension case, both independent checks done). Logged: Hussain's five-flag chat, V2.2, K-11, Hussain's review, six answers. Still open: Fatema runs T-15 and T-16; Marwan confirms whether a "could break the tool" case is still coming; CP-8 date and version folder.
