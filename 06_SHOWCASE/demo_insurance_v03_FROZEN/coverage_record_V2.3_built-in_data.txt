@@ -1,0 +1,42 @@
+COVERAGE RECORD, C5-A Supplier Risk Control Tower, Group 5 (V2.3, 2026-12-01)
+Run at: 2026-12-01T17:43:31.742Z, rules RR-C5 as of 2026-10-31
+
+FILES READ
+- SUPPLIER_MASTER.csv (built-in): 26 data rows
+- ASSESSMENT_LOG.csv (built-in): 23 data rows
+- MEMO-01.md: 1 memo(s): MEMO-01
+- MEMO-02.md: 1 memo(s): MEMO-02
+- MEMO-03.md: 1 memo(s): MEMO-03
+- MEMO-04.md: 1 memo(s): MEMO-04
+- MEMO-05.md: 1 memo(s): MEMO-05
+- MEMO-06.md: 1 memo(s): MEMO-06
+- MEMO-07.md: 1 memo(s): MEMO-07
+- MEMO-08.md: 1 memo(s): MEMO-08
+- MEMO-09.md: 1 memo(s): MEMO-09
+- MEMO-10.md: 1 memo(s): MEMO-10
+- MEMO-11.md: 1 memo(s): MEMO-11
+- MEMO-12.md: 1 memo(s): MEMO-12
+- MEMO-13.md: 1 memo(s): MEMO-13
+- MEMO-14.md: 1 memo(s): MEMO-14
+- MEMO-15.md: 1 memo(s): MEMO-15
+- MEMO-16.md: 1 memo(s): MEMO-16
+- MEMO-17.md: 1 memo(s): MEMO-17
+- MEMO-18.md: 1 memo(s): MEMO-18
+- MEMO-19.md: 1 memo(s): MEMO-19
+- MEMO-20.md: 1 memo(s): MEMO-20
+- MEMO-21.md: 1 memo(s): MEMO-21
+- MEMO-22.md: 1 memo(s): MEMO-22
+- MEMO-23.md: 1 memo(s): MEMO-23
+- MEMO-24.md: 1 memo(s): MEMO-24
+- BATCH_1_Hussain_2026-11-23.csv: 16 extraction rows
+- BATCH_2_Marwan_2026-11-23.csv: 11 extraction rows
+- BATCH_3_Maryam_2026-11-23.csv: 10 extraction rows
+
+MEMOS READ: 24 distinct
+MEMO-01, MEMO-02, MEMO-03, MEMO-04, MEMO-05, MEMO-06, MEMO-07, MEMO-08, MEMO-09, MEMO-10, MEMO-11, MEMO-12, MEMO-13, MEMO-14, MEMO-15, MEMO-16, MEMO-17, MEMO-18, MEMO-19, MEMO-20, MEMO-21, MEMO-22, MEMO-23, MEMO-24
+Missing numbers in the sequence: none
+Pack memos read: 24 of 24 (MEMO-01 to MEMO-24)
+
+EXTRACTION CHECK
+Verified quotations: 36, NONE rows: 1, rejected: 0
+Memos with no extraction row: none

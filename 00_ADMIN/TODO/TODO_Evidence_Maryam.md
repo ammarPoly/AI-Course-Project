@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Marwan: demo insurance made from the frozen copy V2.3 in `06_SHOWCASE/demo_insurance_v03_FROZEN/` (12 screenshots in run-of-show order, scorecard CSV, coverage record, README with the switch rule); six answers v02 in `06_SHOWCASE/six_answers_v02.md` (one sentence each with evidence, K-12 §4). Maryam: please log both; no need to make the insurance again.
 - 2026-12-01, from Ammar: `_FROZEN` is saved: `03_VERSIONS/v03_2026-12-01_FROZEN/` (V2.3, 2026-12-01). Please finish CP-8 (date and version saved), log the frozen folder, and make the demo insurance from the frozen local copy `03_VERSIONS/v03_2026-12-01_FROZEN/control_tower.html`. Also: Fatema's name is now cleared from the v01 test record copy too (only the hidden property changed), so no Excel file in the repo has a personal name.
 - 2026-12-01, from Fatema: V2.3 public-copy check done (T-28, MATCH): two new screenshots `05_EVIDENCE/T-28_V2.3_*_2026-12-01_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them. All my checks are done.
 - 2026-12-01, from Maryam: done: Fatema's name removed from both Excel files (checked, cells unchanged) and noted in the T-27 evidence line; Marwan's run of show now uses the local file. Only `_FROZEN` from Ammar is still awaited.
