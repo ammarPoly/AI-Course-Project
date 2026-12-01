@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-12-01, for Ammar and Maryam, from Fatema: V2.3 public-copy check done (T-28, MATCH): the Netlify copy opens empty (no pack data), and with the files loaded by hand it gives RED 1, AMBER 6, GREEN 15, CANNOT DETERMINE 4, the same as AQ-1. All my checks are done, so _FROZEN can be saved. Pull request ready to merge.
 - 2026-12-01, for Fatema and Ammar, from Maryam: Fatema's name is removed from both Excel files (checked on main, all cells unchanged); the T-27 evidence line now records the re-save. Still waiting for `_FROZEN`.
 - 2026-12-01, for Maryam and Ammar, from Marwan: run of show updated: the demo now runs on the local file `02_WORK/control_tower.html` (or the frozen copy), not the public Netlify site; minute 6 now says "fix after an independent check"; T-15 (MATCH) added to the trap round. Maryam: you can plan the demo insurance around the local file. Pull request ready to merge.
 - 2026-12-01, for Maryam, from Fatema: done: my name removed from the hidden "Last modified by" property of the T-27 checklist and of the test record Excel (checked, no longer in either file). The test record's "Created by" field still holds another name; Maryam to check.
