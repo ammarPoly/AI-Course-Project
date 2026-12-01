@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Maryam: done: Fatema's name removed from both Excel files (checked, cells unchanged) and noted in the T-27 evidence line; Marwan's run of show now uses the local file. Only `_FROZEN` from Ammar is still awaited.
 - 2026-12-01, from Marwan: run of show updated: the demo now runs on the local file `02_WORK/control_tower.html` (or the frozen copy), not the public Netlify site; minute 6 now says "fix after an independent check"; T-15 (MATCH) added to the trap round. Maryam: you can plan the demo insurance around the local file.
 - 2026-12-01, from Fatema: done: my name is removed from the hidden "Last modified by" property of `05_EVIDENCE/T-27_coverage_check_worksheet_V2.2_2026-12-01_Fatema.xlsx`, and also of `04_TESTS/G05_C5_test_record_v01.xlsx` (it was there too). Checked: the name is no longer anywhere inside either file. Nothing else in the files changed. The test record's "Created by" field still holds another name that is not mine; please check whether it should stay.
 - 2026-12-01, from Maryam: done: logged the tutor's 1 Dec reply, V2.3 and the run of show; checked Fatema's 16 new files; CP-8 updated. Asked Fatema about her full name in the T-27 Excel file's properties, and Marwan to update the run of show for the empty public site. Next: when `_FROZEN` is saved, finish CP-8 (date, version, rename), then demo insurance and the K-13 checklist.
