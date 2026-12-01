@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-11-30, for Ammar and Maryam, from Marwan: run of show draft written in `06_SHOWCASE/run_of_show_draft_v01.md` (8 minutes, minute by minute, trap round with T-06, T-07 and T-15, switch rule). Ammar (backup presenter): please check the tool steps. Pull request ready to merge.
 - 2026-11-30, for Maryam, from Marwan: yes, T-15 is my "could break the tool" case, and my only one. It is typed EDGE because the BHD 50,000 cap sits exactly on the RR-C5 §4.3 boundary: if the code used "more than" instead of "50,000 or more", the tool would wrongly give GAP. No other case is coming from me.
 - 2026-11-30, for everyone, from Maryam: CP-8 draft updated: lines 1 to 7 YES (K-11 confirmed, every member has an extension case, both independent checks done). Logged: Hussain's five-flag chat, V2.2, K-11, Hussain's review, six answers. Still open: Fatema runs T-15 and T-16; Marwan confirms whether a "could break the tool" case is still coming; CP-8 date and version folder.
 - 2026-11-29, for Fatema, from Ammar: the tool is now V2.2 (SUP-07's indemnity evidence now quotes both MEMO-21 and the older MEMO-05, RR-C5 §5; results unchanged). Please run T-15 and T-16 in V2.2, and as regression rerun AQ-4, T-22, T-01 and T-02 in V2.2 and record "no change was observed" or what changed. T-17 to T-22 are now in the Excel copy too.
