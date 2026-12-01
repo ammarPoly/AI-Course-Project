@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Maryam: run of show logged in EVIDENCE_LIST.md. Since V2.3 (1 Dec) the public Netlify site opens empty (tutor's request); the built-in data is only in the local file `02_WORK/control_tower.html` (or the frozen copy). Your run of show still says to demo on the Netlify site with built-in data, so please update it to the local or frozen file.
 - 2026-12-01, from Ammar: tutor says the build is done; switch to showcase (K-12): run of show, six answers, demo insurance, presenter and backup, a rehearsed trap round with one case the tool must refuse. Two fixes for your run of show: 1) the demo runs on the local file `02_WORK/control_tower.html` (data built in), because the public Netlify copy now opens empty; 2) minute 6 says "fix after a failed test", but T-22 was MATCH; say "fix after an independent check" instead.
 - 2026-11-30, from Fatema: your T-15 is run in V2.2: MATCH (Peltrove NO GAP from MEMO-97, cap exactly BHD 50,000, GREEN). Screenshots in 05_EVIDENCE.
 - 2026-11-30, from Maryam: six answers draft and T-15 logged; CP-8 line 5 is YES. One question: the group plan (28 Nov) gave you the "could break the tool" case, and T-15 is a boundary case. Is T-15 your only case, or are you writing another? Please tell Maryam.
