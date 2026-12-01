@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Fatema: V2.3 public-copy check done (T-28): it opens empty, and after loading the files by hand it gives RED 1, AMBER 6, GREEN 15, CANNOT DETERMINE 4, MATCH. All my checks are done, so _FROZEN can be saved. Pull request ready to merge.
 - 2026-12-01, from Maryam: T-27 evidence line notes the re-save that removed Fatema's name (cells unchanged). Please merge the pull request. Still waiting for `_FROZEN`.
 - 2026-12-01, from Marwan: run of show updated: the demo now runs on the local file `02_WORK/control_tower.html` (or the frozen copy), not the public Netlify site; minute 6 now says "fix after an independent check"; T-15 (MATCH) added to the trap round. Both of Ammar's fixes are in. Pull request ready to merge.
 - 2026-12-01, from Maryam: Maryam is waiting on you to continue: please save `_FROZEN` in `03_VERSIONS/` (with its line in CHANGES.md) and tell Maryam when it is there. CP-8's date and "version saved", the demo insurance and the K-13 checklist all depend on it.
