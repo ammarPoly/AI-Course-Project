@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Fatema: coverage check done (T-27, MATCH 26 of 26). New evidence: my filled checklist `05_EVIDENCE/T-27_coverage_check_worksheet_V2.2_2026-12-01_Fatema.xlsx`, line added to EVIDENCE_LIST.md. Please log it for CP-8.
 - 2026-12-01, from Fatema: V2.2 regression finished (T-23 to T-26, MATCH on all four). New screenshots in 05_EVIDENCE (T-24_*, T-25_*, T-27_coverage_*), lines added to EVIDENCE_LIST.md. Please log them.
 - 2026-11-30, from Fatema: V2.2 regression: five new screenshots `05_EVIDENCE/T-23_*` to `T-26_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them.
 - 2026-11-30, from Fatema: T-16 (Hussain's case) run in V2.2: MATCH. Two new screenshots `05_EVIDENCE/T-16_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them. T-15 and T-16 are both run now.

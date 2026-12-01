@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-12-01, for Ammar and Maryam, from Fatema: coverage check done (T-27, INDEPENDENT CHECK): all 26 suppliers checked by hand against the pack, memos right 26 of 26, log row right 26 of 26, MATCH. Filled checklist in 05_EVIDENCE. All Fatema's tasks are now done. Pull request #66 ready to merge.
 - 2026-12-01, for Ammar and Maryam, from Fatema: V2.2 regression finished: T-23 (T-01), T-24 (T-02), T-25 (AQ-4), T-26 (T-22) all MATCH, no change was observed apart from the intended extra MEMO-05 quotation. Pull request #66 ready to merge.
 - 2026-11-30, for Ammar and Maryam, from Fatema: V2.2 regression: T-23 (rerun of T-01) and T-26 (rerun of T-22) run, no change was observed (T-26 shows only the intended extra MEMO-05 quotation). T-24 (T-02) and T-25 (AQ-4) written, one screenshot each still to come. Screenshots in 05_EVIDENCE.
 - 2026-11-30, for Hussain, Maryam and Ammar, from Fatema: T-16 (Hussain's new-memo intake case) run in V2.2: MATCH (SUP-15 Merrowfield stays GAP from MEMO-15, AMBER; MEMO-96 NOT STATED). Two screenshots in 05_EVIDENCE, logged in EVIDENCE_LIST.md. Pull request ready to merge.
