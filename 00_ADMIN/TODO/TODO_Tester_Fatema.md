@@ -10,6 +10,11 @@
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
 - 2026-12-01, from Ammar: tutor says: run T-15 and T-16 on V2.2 (done, MATCH), rerun the regression cases (finish T-24 and T-25), then we save _FROZEN. One more check please, on V2.3: open the public copy (Netlify, after Ammar uploads it), confirm it opens empty, load SUPPLIER_MASTER.csv, ASSESSMENT_LOG.csv, the 24 memos and the 3 batch CSVs by hand, and record whether you get RED 1, AMBER 6, GREEN 15, CANNOT DETERMINE 4 (write your expected result first). Then open your pull request.
+- 2026-12-01, from Fatema: coverage check done (T-27, MATCH 26 of 26). All my tasks are done: T-15, T-16, the V2.2 regression (T-23 to T-26) and the coverage check.
+- 2026-12-01, from Fatema: V2.2 regression finished: T-23 to T-26 MATCH. Last thing: the 26-supplier coverage check (T-27) with the worksheet in 04_TESTS.
+- 2026-11-30, from Fatema: V2.2 regression rows T-23 to T-26 written; T-23 and T-26 run (no change). Still to do: scorecard screenshot for T-24, Contradictions box for T-25, then the 26-supplier coverage check.
+- 2026-11-30, from Fatema: T-16 run in V2.2: MATCH. Next: the V2.2 regression (T-01, T-02, AQ-4, T-22) and the 26-supplier coverage check.
+- 2026-11-30, from Fatema: T-15 run in V2.2: MATCH. Next: T-16, then the V2.2 regression (T-01, T-02, AQ-4, T-22) and the 26-supplier coverage check.
 - 2026-11-30, from Maryam: T-15 (Marwan) and T-16 (Hussain) are still NOT RUN. When you run them, please send Maryam the screenshots to log.
 - 2026-11-29, from Ammar: the tool is now V2.2 (SUP-07's indemnity evidence now quotes both MEMO-21 and the older MEMO-05, RR-C5 §5; results unchanged). Please run T-15 and T-16 in V2.2, and as regression rerun AQ-4, T-22, T-01 and T-02 in V2.2 and record "no change was observed" or what changed. T-17 to T-22 are now in the Excel copy too.
 - 2026-11-29, from Hussain: the five-flag trace (moved from you to Hussain on 28 Nov) is done: T-17 to T-22, MATCH on all six, in the test record. Nothing to do for it; T-16 is still yours to run.
