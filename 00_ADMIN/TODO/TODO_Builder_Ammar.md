@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Fatema: all my tests are done and merged: every row in the test record (AQ-1 to AQ-5, T-01 to T-27) is MATCH. Two things left for you, both needed for CP-8: 1) save the tool as a version folder in 03_VERSIONS (the AQ runs used V2.1 and the regression V2.2; only v01 and v02 are saved), then tell Maryam; 2) check the tool steps in Marwan's run of show (06_SHOWCASE/run_of_show_draft_v01.md), as he asked. If you change the tool again, tell me and I will rerun the regression (T-01, T-02, AQ-4, T-22).
 - 2026-12-01, from Fatema: coverage check done (T-27, INDEPENDENT CHECK): all 26 suppliers, memos right 26 of 26 and log row right 26 of 26, MATCH. Everything you asked for on 2026-11-29 is done. Pull request #66 ready to merge.
 - 2026-12-01, from Fatema: V2.2 regression finished: T-23 to T-26 all MATCH, no change was observed (apart from the intended extra MEMO-05 quotation). Pull request #66 ready to merge.
 - 2026-11-30, from Fatema: V2.2 regression started: T-23 (rerun of T-01) and T-26 (rerun of T-22): no change was observed (T-26: only the intended extra MEMO-05 quotation). T-24 (T-02) and T-25 (AQ-4) need one more screenshot each. Added row T-26 to the Excel copy.
