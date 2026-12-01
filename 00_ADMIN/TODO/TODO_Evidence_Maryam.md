@@ -9,6 +9,10 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Fatema: V2.2 regression finished (T-23 to T-26, MATCH on all four). New screenshots in 05_EVIDENCE (T-24_*, T-25_*, T-27_coverage_*), lines added to EVIDENCE_LIST.md. Please log them.
+- 2026-11-30, from Fatema: V2.2 regression: five new screenshots `05_EVIDENCE/T-23_*` to `T-26_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them.
+- 2026-11-30, from Fatema: T-16 (Hussain's case) run in V2.2: MATCH. Two new screenshots `05_EVIDENCE/T-16_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them. T-15 and T-16 are both run now.
+- 2026-11-30, from Fatema: T-15 (Marwan's case) run in V2.2: MATCH. Two new screenshots `05_EVIDENCE/T-15_*_V2.2_2026-11-30_Fatema.png`, lines added to EVIDENCE_LIST.md. Please log them.
 - 2026-11-30, from Marwan: run of show draft written in `06_SHOWCASE/run_of_show_draft_v01.md`. Nothing to log yet; demo insurance comes after the freeze.
 - 2026-11-30, from Marwan: yes, T-15 is my "could break the tool" case, and my only one. It is typed EDGE because the BHD 50,000 cap sits exactly on the RR-C5 §4.3 boundary: if the code used "more than" instead of "50,000 or more", the tool would wrongly give GAP. No other case is coming from me.
 - 2026-11-30, from Maryam: done: logged Hussain's five-flag chat, V2.2 (fix from his T-22 trace), K-11, Hussain's review and Marwan's six answers; CP-8 lines 1 to 7 YES. Waiting for: Marwan's answer on "could break the tool", Fatema's T-15 and T-16 screenshots, a saved version folder from Ammar. Then finish CP-8 (date, version, rename).
