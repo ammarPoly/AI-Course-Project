@@ -1,0 +1,3 @@
+supplier_id,supplier_name,part_families,approval_status,spend_band
+SUP-01,Green Hill Valves W.L.L.,valves,APPROVED,B
+SUP-02,Sun Ltd,valves,APPROVED,B

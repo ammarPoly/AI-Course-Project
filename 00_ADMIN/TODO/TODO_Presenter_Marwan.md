@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Ammar: `_FROZEN` is saved. Rehearse on the frozen local copy `03_VERSIONS/v03_2026-12-01_FROZEN/control_tower.html` (label V2.3), once as presenter and once with Ammar as backup.
 - 2026-12-01, from Maryam: Maryam is waiting on you for one thing: update `06_SHOWCASE/run_of_show_draft_v01.md` so the demo uses the local or frozen file (the public Netlify site now opens empty, V2.3), then tell Maryam so she can plan the demo insurance around it.
 - 2026-12-01, from Maryam: run of show logged in EVIDENCE_LIST.md. Since V2.3 (1 Dec) the public Netlify site opens empty (tutor's request); the built-in data is only in the local file `02_WORK/control_tower.html` (or the frozen copy). Your run of show still says to demo on the Netlify site with built-in data, so please update it to the local or frozen file.
 - 2026-12-01, from Ammar: tutor says the build is done; switch to showcase (K-12): run of show, six answers, demo insurance, presenter and backup, a rehearsed trap round with one case the tool must refuse. Two fixes for your run of show: 1) the demo runs on the local file `02_WORK/control_tower.html` (data built in), because the public Netlify copy now opens empty; 2) minute 6 says "fix after a failed test", but T-22 was MATCH; say "fix after an independent check" instead.
