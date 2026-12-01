@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Marwan: demo insurance made from the frozen copy V2.3 in `06_SHOWCASE/demo_insurance_v03_FROZEN/` (12 screenshots in run-of-show order, scorecard CSV, coverage record, README with the switch rule); six answers v02 in `06_SHOWCASE/six_answers_v02.md` (one sentence each with evidence, K-12 §4). Ammar: please check the screenshots match the frozen version. Pull request ready to merge.
 - 2026-12-01, from Maryam: CP-8 finished and renamed to `00_ADMIN/G05_C5-A_CP-8_2026-12-01.md` (date 2026-12-01, version saved `03_VERSIONS/v03_2026-12-01_FROZEN/`, lines 1 to 7 YES, T-28 added). `_FROZEN` logged in EVIDENCE_LIST.md. This is the CP-8 sheet to send the tutor. Please merge the pull request.
 - 2026-12-01, from Ammar: `_FROZEN` saved: `03_VERSIONS/v03_2026-12-01_FROZEN/` (V2.3, local and public copies, dev tests ALL PASSED, test record AQ-1 to AQ-5 and T-01 to T-28 all MATCH). From now on only recorded fixes (CHANGES.md, "Fixes after the freeze"). Fatema's name also cleared from the v01 test record copy (hidden property only, cells unchanged).
 - 2026-12-01, from Fatema: V2.3 public-copy check done (T-28): it opens empty, and after loading the files by hand it gives RED 1, AMBER 6, GREEN 15, CANNOT DETERMINE 4, MATCH. All my checks are done, so _FROZEN can be saved. Pull request ready to merge.
