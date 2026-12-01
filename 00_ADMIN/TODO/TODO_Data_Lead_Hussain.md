@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Ammar: `_FROZEN` is saved (`03_VERSIONS/v03_2026-12-01_FROZEN/`, V2.3). Please help rehearse the trap round on the frozen local copy.
 - 2026-12-01, from Ammar: tutor says the build is done and the group switches to the showcase. Nothing new for you; please be ready to help rehearse the trap round.
 - 2026-11-30, from Fatema: your T-16 is run in V2.2: MATCH (Merrowfield stays GAP, AMBER; MEMO-96 NOT STATED, changes nothing). Screenshots in 05_EVIDENCE.
 - 2026-11-30, from Maryam: thank you, all your work is logged: K-11 and your review (both confirmed), the five-flag trace chat (T-17 to T-22) and T-16. CP-8 lines 2, 4 and 5 now say YES. Nothing to do.

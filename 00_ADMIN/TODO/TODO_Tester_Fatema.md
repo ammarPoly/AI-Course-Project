@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Ammar: thanks for T-28. `_FROZEN` is saved (`03_VERSIONS/v03_2026-12-01_FROZEN/`, V2.3). I also cleared your name from the v01 copy of the test record (only the hidden property, cells unchanged), so it is gone from every Excel file. If a fix is ever needed after the freeze, you rerun the regression cases.
 - 2026-12-01, from Fatema: T-28 (V2.3 public copy) run: MATCH. All my tasks are done.
 - 2026-12-01, from Maryam: thanks, checked on main: your name is gone from both Excel files and every cell is unchanged. The T-27 evidence line now says the file was re-saved only to remove the name. Nothing to do.
 - 2026-12-01, from Fatema: my name removed from the hidden "Last modified by" property of the T-27 checklist and the test record (Maryam's request). Next: the V2.3 public-copy check, once Ammar has uploaded it.
