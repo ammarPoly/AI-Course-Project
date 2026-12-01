@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-01, from Maryam: thank you, all your evidence is checked (every screenshot fine, no personal details) and CP-8 now has T-15, T-16, the V2.2 regression and T-27. One thing: the hidden properties of `05_EVIDENCE/T-27_coverage_check_worksheet_V2.2_2026-12-01_Fatema.xlsx` (File, Info, "Last modified by") contain your full name. K-05 says no personal details in evidence. If you want it removed, re-save it with that field cleared and replace the file (tell Maryam), otherwise tell me you are fine with it.
 - 2026-12-01, from Ammar: tutor says: run T-15 and T-16 on V2.2 (done, MATCH), rerun the regression cases (finish T-24 and T-25), then we save _FROZEN. One more check please, on V2.3: open the public copy (Netlify, after Ammar uploads it), confirm it opens empty, load SUPPLIER_MASTER.csv, ASSESSMENT_LOG.csv, the 24 memos and the 3 batch CSVs by hand, and record whether you get RED 1, AMBER 6, GREEN 15, CANNOT DETERMINE 4 (write your expected result first). Then open your pull request.
 - 2026-12-01, from Fatema: coverage check done (T-27, MATCH 26 of 26). All my tasks are done: T-15, T-16, the V2.2 regression (T-23 to T-26) and the coverage check.
 - 2026-12-01, from Fatema: V2.2 regression finished: T-23 to T-26 MATCH. Last thing: the 26-supplier coverage check (T-27) with the worksheet in 04_TESTS.
