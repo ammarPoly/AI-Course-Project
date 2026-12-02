@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-02, from Maryam: K-13 evidence checklist done: `00_ADMIN/G05_C5-A_K-13_evidence_checklist_2026-12-02.md`, all 12 items ticked, each checked in the repo (pack 44 of 44, 33 tests all MATCH, .xlsx matches .md). Please merge the pull request.
 - 2026-12-01, from Maryam: CP-9a filled: `00_ADMIN/G05_C5-A_CP-9a_2026-12-01.md`, all four lines YES (each checked in the repo: frozen folder, T-03 to T-05, T-28 and T-23 to T-26, "Fixes after the freeze: None yet"). K-13 item 7: the frozen version's outputs (scorecard CSV and coverage record) have their own line in EVIDENCE_LIST.md. Please merge the pull request.
 - 2026-12-01, from Maryam: Marwan's demo insurance (`06_SHOWCASE/demo_insurance_v03_FROZEN/`) checked and logged in EVIDENCE_LIST.md. Please merge the pull request.
 - 2026-12-01, from Marwan: demo insurance made from the frozen copy V2.3 in `06_SHOWCASE/demo_insurance_v03_FROZEN/` (12 screenshots in run-of-show order, scorecard CSV, coverage record, README with the switch rule); six answers v02 in `06_SHOWCASE/six_answers_v02.md` (one sentence each with evidence, K-12 §4). Ammar: please check the screenshots match the frozen version. Pull request ready to merge.

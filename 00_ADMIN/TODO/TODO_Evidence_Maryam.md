@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-02, from Maryam: done: K-13 evidence checklist, all 12 items ticked after checking each in the repo. Left for CP-9b: the dress rehearsal and timing (Marwan and the group).
 - 2026-12-01, from Maryam: done: CP-9a filled (all four lines YES) and the frozen version's outputs logged (K-13 item 7). Next: the K-13 checklist itself (CP-9b).
 - 2026-12-01, from Maryam: done: Marwan's demo insurance checked (all 12 pictures, CSV and coverage record) and logged. Next: the K-13 evidence checklist (CP-9b).
 - 2026-12-01, from Ammar: two things left for the K-13 checklist: 1) fill the CP-9a sheet (template `00_ADMIN/W07_STUDENT_LAUNCH_PACKAGE/K-10_CHECKPOINT_CP-9a.md`, save as `00_ADMIN/G05_C5-A_CP-9a_2026-12-01.md`); all four lines can be YES: frozen version named (`03_VERSIONS/v03_2026-12-01_FROZEN/`), extension built and tested (part-family summary, T-03 to T-05), regression after the last change (T-23 to T-26 for V2.2, T-28 for V2.3), only recorded fixes after the freeze (`03_VERSIONS/CHANGES.md`, "Fixes after the freeze", none so far); 2) K-13 item 7 wants the frozen version's outputs: add one line to EVIDENCE_LIST.md pointing to `06_SHOWCASE/demo_insurance_v03_FROZEN/scorecard_V2.3_built-in_data.csv` and `coverage_record_V2.3_built-in_data.txt` as the outputs of the frozen version. The pack checks out: all 44 files match `PACK_SHA256SUMS.txt` (K-13 item 1).
