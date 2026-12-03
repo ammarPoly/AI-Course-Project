@@ -4,6 +4,7 @@ One line per change, newest first. Every member's Claude adds a line here (and i
 
 Format: `- YYYY-MM-DD, for <member>, from <member>: what was done. What to do now.`
 
+- 2026-12-03, for Maryam and Ammar, from Ammar: README.md now names the frozen version (`03_VERSIONS/v03_2026-12-01_FROZEN/`, V2.3) as the latest saved and showcase version, with the Netlify link. Nothing to do.
 - 2026-12-02, for everyone, from Maryam: K-13 evidence checklist done (`00_ADMIN/G05_C5-A_K-13_evidence_checklist_2026-12-02.md`): all 12 items ticked, each checked in the repo. Only gap noted: Fatema's memo re-read has no exported chat (results are in the test record). Next for the group: the CP-9b dress rehearsal and timing.
 - 2026-12-01, for everyone, from Maryam: CP-9a filled (`00_ADMIN/G05_C5-A_CP-9a_2026-12-01.md`): frozen version, extension tested, regression after the last change, only recorded fixes after the freeze, all YES. Frozen outputs logged for K-13 item 7.
 - 2026-12-01, for Marwan and Ammar, from Maryam: demo insurance (`06_SHOWCASE/demo_insurance_v03_FROZEN/`) checked and logged as evidence: all 12 screenshots match the README, V2.3, no personal details. Optional for Marwan: a screenshot showing Peltrove GREEN for the T-15 trap.

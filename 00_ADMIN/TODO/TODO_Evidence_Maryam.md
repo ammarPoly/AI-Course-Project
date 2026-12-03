@@ -9,6 +9,7 @@
 
 Newest first. Whenever someone's Claude finishes or changes something that affects you, it adds a line here (see `CLAUDE.md`). The full log for everyone is in `00_ADMIN/TEAM_NOTES.md`.
 
+- 2026-12-03, from Ammar: README.md now names the frozen version (`03_VERSIONS/v03_2026-12-01_FROZEN/`, V2.3) as the latest saved and showcase version, with the Netlify link. Nothing to do.
 - 2026-12-02, from Maryam: done: K-13 evidence checklist, all 12 items ticked after checking each in the repo. Left for CP-9b: the dress rehearsal and timing (Marwan and the group).
 - 2026-12-01, from Maryam: done: CP-9a filled (all four lines YES) and the frozen version's outputs logged (K-13 item 7). Next: the K-13 checklist itself (CP-9b).
 - 2026-12-01, from Maryam: done: Marwan's demo insurance checked (all 12 pictures, CSV and coverage record) and logged. Next: the K-13 evidence checklist (CP-9b).
