@@ -8,8 +8,8 @@ This repository is Group 5's canonical group folder (K-04 layout).
 | Project and variant | C5-A Supplier Risk Control Tower |
 | Members (first names or the codes the instructor uses) | Ammar (build lead), Hussain (data / input lead), Fatema (tester), Maryam (evidence lead), Marwan (presenter) |
 | Where the current working version is | `02_WORK/control_tower.html` (open it in a browser; works offline) |
-| Latest saved version | `03_VERSIONS/` … |
-| Frozen showcase version (from feature freeze) | |
+| Latest saved version | `03_VERSIONS/v03_2026-12-01_FROZEN/` (page label V2.3, 2026-12-01; change notes in `03_VERSIONS/CHANGES.md`) |
+| Frozen showcase version (from feature freeze) | `03_VERSIONS/v03_2026-12-01_FROZEN/control_tower.html` (local, data built in, for the demo); public copy (opens empty, files loaded by hand) at https://riskcontroltowerv2.netlify.app/ = `03_VERSIONS/v03_2026-12-01_FROZEN/netlify_public/index.html` |
 
 Keep **one canonical folder** wherever your group already shares files. **Every member keeps a local copy of `01_PACK_AS_ISSUED/`.**
 
